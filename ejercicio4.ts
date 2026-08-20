@@ -1,12 +1,8 @@
-const numeros: number[] = [1,5,2,6]
+const numeros: number[] = [123,5,2,136,2,23,457,213,87,23,7,86,155,76,182]
 
 var suma: number = 0
-var cont: number = 0
 for (const num of numeros){
-    cont += 1
     suma += num;
 }
 
-var promedio: number = suma / cont
-
-console.log(promedio);
+console.log(suma);
