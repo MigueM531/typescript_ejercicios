@@ -1,7 +1,7 @@
 class Persona {
-    nombre: String
-    ciudad: String 
-    edad: Number;
+    nombre: string;
+    ciudad: string;
+    edad: number;
 
     public constructor(nombre: string, ciudad: string, edad: number) {
         this.nombre = nombre
