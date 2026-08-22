@@ -17,8 +17,8 @@ class Estudiante {
 
 const estudiantes: Estudiante[] = [
     new Estudiante("Ana", 4, [
-        { nombre: "Cálculo", nota: 4.5 },
-        { nombre: "Electronica", nota: 3.8 }
+        { nombre: "Cálculo", nota: 3.5 },
+        { nombre: "Electronica", nota: 3.3 }
     ]),
     new Estudiante("Carlos", 2, [
         { nombre: "Desarrollo Web", nota: 5.0 },
